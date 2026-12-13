@@ -18,7 +18,13 @@ Para el analisis se desarrollaron las siguiengtes etapas:
 - Segmentación de clientes
 - Elaboración de informe ejecutivo para stakeholders
 
-CÓMO EJECUTAR EL NOTEBOOK (por ejemplo, abrirlo en Google Colab)
-
-
+CÓMO EJECUTAR EL NOTEBOOK 
+- Ingrese a github en el siguiente link:
+  https://github.com/mariolatorre59-hub/ConnectaTel_analysis
+  de click sobre el notbook a editar
+  S7 Version-Estudiante-Project-ConnectaTel
+  
 una breve guía de reproducción.
+1. Abrir `notebooks/S7 Version-Estudiante-Project-ConnectaTel.ipynb`
+2. Ejecuta las celdas en orden
+3. El notebook carga automáticamente el dataset desde `/data/` o desde un enlace público (según corresponda)
